@@ -258,15 +258,15 @@
  "pembanding": {
   "indeks": "ROMI",
   "sumber": "NOAA PSL · ROMI (berbasis OLR saja)",
-  "tanggal": "2026-11-23",
-  "rmm1": -0.269,
-  "rmm2": 1.277,
-  "amplitudo": 1.305,
-  "sudut": 101.9,
+  "tanggal": "2026-11-24",
+  "rmm1": -0.293,
+  "rmm2": 1.196,
+  "amplitudo": 1.231,
+  "sudut": 103.8,
   "aktif": true,
   "fase": 7,
   "faseArah": 7,
-  "jarakBatas": 11.9,
+  "jarakBatas": 13.8,
   "faseTetangga": 6
  },
  "galatSumber": {
