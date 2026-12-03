@@ -1,30 +1,18 @@
 {
  "indeks": "RMM",
  "sumber": "BoM RMM · salinan harian repositori dasarian",
- "tanggal": "2026-11-29",
- "rmm1": -0.624,
- "rmm2": -0.975,
- "amplitudo": 1.158,
- "sudut": 237.4,
+ "tanggal": "2026-12-01",
+ "rmm1": -0.868,
+ "rmm2": -1.278,
+ "amplitudo": 1.544,
+ "sudut": 235.8,
  "aktif": true,
  "fase": 2,
  "faseArah": 2,
- "jarakBatas": 12.4,
+ "jarakBatas": 10.8,
  "faseTetangga": 1,
  "label": "MJO aktif, fase 2",
  "jejak": [
-  {
-   "tanggal": "2026-10-21",
-   "rmm1": -0.26,
-   "rmm2": -1.0,
-   "amplitudo": 1.03
-  },
-  {
-   "tanggal": "2026-10-22",
-   "rmm1": -0.23,
-   "rmm2": -0.9,
-   "amplitudo": 0.93
-  },
   {
    "tanggal": "2026-10-23",
    "rmm1": -0.2,
@@ -252,24 +240,33 @@
    "rmm1": -0.62,
    "rmm2": -0.97,
    "amplitudo": 1.16
+  },
+  {
+   "tanggal": "2026-11-30",
+   "rmm1": -0.9,
+   "rmm2": -0.91,
+   "amplitudo": 1.29
+  },
+  {
+   "tanggal": "2026-12-01",
+   "rmm1": -0.87,
+   "rmm2": -1.28,
+   "amplitudo": 1.54
   }
  ],
  "catatan": "RMM resmi BoM (sumber yang sama dengan dashboard dasarian dan rilis BMKG); nilai hari terakhir dapat direvisi.",
  "pembanding": {
-  "indeks": "ROMI",
-  "sumber": "NOAA PSL · ROMI (berbasis OLR saja)",
-  "tanggal": "2026-11-26",
-  "rmm1": -0.273,
-  "rmm2": 0.748,
-  "amplitudo": 0.797,
-  "sudut": 110.1,
-  "aktif": false,
-  "fase": null,
-  "faseArah": 7,
-  "jarakBatas": 20.1,
-  "faseTetangga": 6
- },
- "galatSumber": {
-  "VPM (psl.noaa.gov)": "data valid terakhir 2026-11-16 (16 hari lalu): usang; 3 baris terakhir file mentah: ['2026 11 14  0    -0.02897    -1.52546     1.52574', '2026 11 15  0    -0.05137    -1.46943     1.47032', '2026 11 16  0    -0.34141    -1.33431     1.37730']"
+  "indeks": "VPM",
+  "sumber": "NOAA PSL · CORe VPM (angin + kecepatan potensial, tipe RMM)",
+  "tanggal": "2026-11-29",
+  "rmm1": 0.93,
+  "rmm2": -1.223,
+  "amplitudo": 1.536,
+  "sudut": 307.3,
+  "aktif": true,
+  "fase": 3,
+  "faseArah": 3,
+  "jarakBatas": 7.7,
+  "faseTetangga": 4
  }
 }
