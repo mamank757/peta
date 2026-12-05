@@ -1,24 +1,18 @@
 {
  "indeks": "RMM",
  "sumber": "BoM RMM · salinan harian repositori dasarian",
- "tanggal": "2026-12-02",
- "rmm1": -0.91,
- "rmm2": -1.452,
- "amplitudo": 1.714,
- "sudut": 237.9,
+ "tanggal": "2026-12-03",
+ "rmm1": -0.832,
+ "rmm2": -1.512,
+ "amplitudo": 1.726,
+ "sudut": 241.2,
  "aktif": true,
  "fase": 2,
  "faseArah": 2,
- "jarakBatas": 12.9,
+ "jarakBatas": 16.2,
  "faseTetangga": 1,
  "label": "MJO aktif, fase 2",
  "jejak": [
-  {
-   "tanggal": "2026-10-24",
-   "rmm1": -0.21,
-   "rmm2": -1.11,
-   "amplitudo": 1.13
-  },
   {
    "tanggal": "2026-10-25",
    "rmm1": -0.3,
@@ -252,6 +246,12 @@
    "rmm1": -0.91,
    "rmm2": -1.45,
    "amplitudo": 1.71
+  },
+  {
+   "tanggal": "2026-12-03",
+   "rmm1": -0.83,
+   "rmm2": -1.51,
+   "amplitudo": 1.73
   }
  ],
  "catatan": "RMM resmi BoM (sumber yang sama dengan dashboard dasarian dan rilis BMKG); nilai hari terakhir dapat direvisi.",
