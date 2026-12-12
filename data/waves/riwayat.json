@@ -1,4 +1,4 @@
-{"kolom":["tanggal","mjo","kelvin","rossby"],"sigma":{"mjo":6.787,"kelvin":3.4619,"rossby":3.1924},"ujung":"ramp","jendela":1500,"metode":"OLR tersaring Wheeler-Kiladis, estimasi waktu-nyata (hanya data sampai tanggal itu) / sigma tetap","diperbarui":"2026-12-10T18:45Z","data":[
+{"kolom":["tanggal","mjo","kelvin","rossby"],"sigma":{"mjo":6.787,"kelvin":3.4619,"rossby":3.1924},"ujung":"ramp","jendela":1500,"metode":"OLR tersaring Wheeler-Kiladis, estimasi waktu-nyata (hanya data sampai tanggal itu) / sigma tetap","diperbarui":"2026-12-12T02:42Z","data":[
 ["1997-01-01",1.729,-0.335,0.537],
 ["1997-01-02",1.946,-0.158,0.23],
 ["1997-01-03",2.182,-0.052,-0.151],
@@ -10931,5 +10931,6 @@
 ["2026-12-04",0.771,1.582,1.588],
 ["2026-12-05",0.974,0.891,1.991],
 ["2026-12-06",1.224,0.688,2.026],
-["2026-12-07",1.471,0.395,2.017]
+["2026-12-07",1.471,0.395,2.017],
+["2026-12-08",1.591,0.584,1.675]
 ]}
