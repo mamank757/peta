@@ -258,15 +258,15 @@
  "pembanding": {
   "indeks": "VPM",
   "sumber": "NOAA PSL · CORe VPM (angin + kecepatan potensial, tipe RMM)",
-  "tanggal": "2026-12-10",
-  "rmm1": -0.086,
-  "rmm2": -1.837,
-  "amplitudo": 1.839,
-  "sudut": 267.3,
+  "tanggal": "2026-12-11",
+  "rmm1": -0.666,
+  "rmm2": -2.036,
+  "amplitudo": 2.142,
+  "sudut": 251.9,
   "aktif": true,
   "fase": 2,
   "faseArah": 2,
-  "jarakBatas": 2.7,
+  "jarakBatas": 18.1,
   "faseTetangga": 3
  }
 }
