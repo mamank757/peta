@@ -1,6 +1,6 @@
 {
  "gelombang": "rossby",
- "tanggal": "2026-12-11",
+ "tanggal": "2026-12-12",
  "sumber": "NOAA OLR CDR v2 (PSL) · filter Wheeler-Kiladis",
  "satuan": "W/m²",
  "vmax": 15,
@@ -14,15 +14,15 @@
    211.25
   ]
  ],
- "nilaiBox": 4.81,
- "sigma": 3.23,
- "z": 1.49,
- "zKalibrasi": 1.37,
- "galatZ": 1.02,
- "fase": "tertekan",
+ "nilaiBox": 3.35,
+ "sigma": 3.24,
+ "z": 1.03,
+ "zKalibrasi": 0.97,
+ "galatZ": 1.03,
+ "fase": "netral",
  "aktif": false,
- "koherensiHulu": 0.91,
- "korelasiPropagasi": 0.91,
+ "koherensiHulu": 0.92,
+ "korelasiPropagasi": 0.92,
  "dominansi": 0.18,
  "dominansiPersentil": 78,
  "opasitas": 0.75,
@@ -31,33 +31,33 @@
   "hari": 90,
   "lon0": 30.0,
   "lon1": 210.0,
-  "tanggal0": "2026-09-13",
-  "tanggal1": "2026-12-11"
+  "tanggal0": "2026-09-14",
+  "tanggal1": "2026-12-12"
  },
  "catatan": "3-5 hari terakhir kurang andal (efek tepi filter). Bukan pengganti produk resmi CPC.",
  "keandalanTepi": {
-  "korelasi": 0.63,
-  "kemiringan": 0.43,
-  "kalibrasi": 0.92,
-  "rmseSigma": 1.02,
+  "korelasi": 0.62,
+  "kemiringan": 0.41,
+  "kalibrasi": 0.94,
+  "rmseSigma": 1.03,
   "n": 30,
   "metodeUjung": "ramp"
  },
  "keandalan": "sedang",
  "ringkas7hari": {
   "nilai": [
-   3.4,
+   4.0,
+   4.7,
+   5.0,
+   5.0,
    4.6,
-   5.4,
-   5.9,
-   5.9,
-   5.5,
-   4.8
+   4.0,
+   3.3
   ],
-  "minimum": 3.4,
-  "zMinimum": 1.05,
-  "hariLalu": 6,
-  "tanggalMinimum": "2026-12-05"
+  "minimum": 3.3,
+  "zMinimum": 1.03,
+  "hariLalu": 0,
+  "tanggalMinimum": "2026-12-12"
  },
  "vektor": false,
  "anomaliU850": null,
@@ -65,6 +65,6 @@
  "vortisitas": null,
  "vektorAlasan": "RuntimeError: unduhan gagal/rusak: https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/Dailies/pressure/uwnd.2026.nc",
  "arah": "Barat (ER n=1)",
- "label": "Fase tertekan (kering)",
- "dampak": "Hujan cenderung berkurang"
+ "label": "Sinyal lemah/netral",
+ "dampak": "Tidak dominan"
 }
