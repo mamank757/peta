@@ -1,6 +1,6 @@
 {
  "gelombang": "mjo",
- "tanggal": "2026-12-17",
+ "tanggal": "2026-12-18",
  "sumber": "NOAA OLR CDR v2 (PSL) · filter Wheeler-Kiladis",
  "satuan": "W/m²",
  "vmax": 30,
@@ -14,50 +14,50 @@
    211.25
   ]
  ],
- "nilaiBox": 7.35,
- "sigma": 8.2,
- "z": 0.9,
- "zKalibrasi": 0.87,
- "galatZ": 0.48,
+ "nilaiBox": 4.83,
+ "sigma": 8.19,
+ "z": 0.59,
+ "zKalibrasi": 0.55,
+ "galatZ": 0.46,
  "fase": "netral",
  "aktif": false,
- "koherensiHulu": 0.94,
- "korelasiPropagasi": 0.94,
- "dominansi": 0.66,
- "dominansiPersentil": 14,
+ "koherensiHulu": 0.95,
+ "korelasiPropagasi": 0.95,
+ "dominansi": 0.6,
+ "dominansiPersentil": 8,
  "opasitas": 0.75,
  "indeksKelvin": 0.0,
  "hov": {
   "hari": 90,
   "lon0": 30.0,
   "lon1": 210.0,
-  "tanggal0": "2026-09-19",
-  "tanggal1": "2026-12-17"
+  "tanggal0": "2026-09-20",
+  "tanggal1": "2026-12-18"
  },
  "catatan": "3-5 hari terakhir kurang andal (efek tepi filter). Bukan pengganti produk resmi CPC.",
  "keandalanTepi": {
-  "korelasi": 0.64,
-  "kemiringan": 0.43,
-  "kalibrasi": 0.97,
-  "rmseSigma": 0.48,
+  "korelasi": 0.65,
+  "kemiringan": 0.46,
+  "kalibrasi": 0.93,
+  "rmseSigma": 0.46,
   "n": 30,
   "metodeUjung": "ramp"
  },
  "keandalan": "sedang",
  "ringkas7hari": {
   "nilai": [
-   12.9,
-   12.4,
-   11.8,
-   10.9,
-   9.9,
+   11.4,
+   10.7,
+   9.8,
    8.7,
-   7.3
+   7.5,
+   6.2,
+   4.8
   ],
-  "minimum": 7.3,
-  "zMinimum": 0.9,
+  "minimum": 4.8,
+  "zMinimum": 0.59,
   "hariLalu": 0,
-  "tanggalMinimum": "2026-12-17"
+  "tanggalMinimum": "2026-12-18"
  },
  "vektor": false,
  "anomaliU850": null,
