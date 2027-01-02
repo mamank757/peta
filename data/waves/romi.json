@@ -1,24 +1,18 @@
 {
  "indeks": "RMM",
  "sumber": "BoM RMM · salinan harian repositori dasarian",
- "tanggal": "2026-12-30",
- "rmm1": -0.295,
- "rmm2": 0.742,
- "amplitudo": 0.798,
- "sudut": 111.7,
+ "tanggal": "2026-12-31",
+ "rmm1": -0.112,
+ "rmm2": 0.661,
+ "amplitudo": 0.671,
+ "sudut": 99.7,
  "aktif": false,
  "fase": null,
  "faseArah": 7,
- "jarakBatas": 21.7,
+ "jarakBatas": 9.7,
  "faseTetangga": 6,
  "label": "MJO lemah (amplitudo < 1), tidak ada fase",
  "jejak": [
-  {
-   "tanggal": "2026-11-21",
-   "rmm1": 1.02,
-   "rmm2": -0.79,
-   "amplitudo": 1.29
-  },
   {
    "tanggal": "2026-11-22",
    "rmm1": 0.85,
@@ -252,21 +246,27 @@
    "rmm1": -0.29,
    "rmm2": 0.74,
    "amplitudo": 0.8
+  },
+  {
+   "tanggal": "2026-12-31",
+   "rmm1": -0.11,
+   "rmm2": 0.66,
+   "amplitudo": 0.67
   }
  ],
  "catatan": "RMM resmi BoM (sumber yang sama dengan dashboard dasarian dan rilis BMKG); nilai hari terakhir dapat direvisi.",
  "pembanding": {
   "indeks": "VPM",
   "sumber": "NOAA PSL · CORe VPM (angin + kecepatan potensial, tipe RMM)",
-  "tanggal": "2026-12-28",
-  "rmm1": 0.33,
-  "rmm2": 0.296,
-  "amplitudo": 0.443,
-  "sudut": 41.9,
+  "tanggal": "2026-12-29",
+  "rmm1": 0.392,
+  "rmm2": 0.474,
+  "amplitudo": 0.615,
+  "sudut": 50.4,
   "aktif": false,
   "fase": null,
-  "faseArah": 5,
-  "jarakBatas": 3.1,
-  "faseTetangga": 6
+  "faseArah": 6,
+  "jarakBatas": 5.4,
+  "faseTetangga": 5
  }
 }
